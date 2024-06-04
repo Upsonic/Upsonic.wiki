@@ -1,4 +1,3 @@
-# Usage
 
 ## Profile Selection
 
