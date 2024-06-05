@@ -1,3 +1,9 @@
+## Local Moddels With Ollama
+We just released our local model support. You can use `llava` and ``bakllava` models with ollama inside of the apps. But as you can understand with this way assistant not able to hear you and speak. 
+
+> Just go to llm settings in UI and select a `Ollama` model.
+
+
 
 ## Profile Selection
 
