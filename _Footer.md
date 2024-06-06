@@ -1,1 +1,1 @@
-Don't forget to star
+If you like it, you can give a star to support =)
