@@ -13,7 +13,7 @@ Hi, this is the installation wiki. Welcome and hope to install as well.
 3. Run the following command:
 
 ```sh
-pip3 install gpt-computer-assistant
+pip3 install gpt-computer-assistant[base]
 ```
 
 4. To start the application:
@@ -39,7 +39,7 @@ computerassistant
 3. Run the following command:
 
 ```sh
-pip3 install gpt-computer-assistant
+pip3 install gpt-computer-assistant[base]
 ```
 
 4. To start the application:
@@ -70,7 +70,7 @@ sudo apt install python3 python3-pip
 3. Run the following command:
 
 ```sh
-pip3 install gpt-computer-assistant
+pip3 install gpt-computer-assistant[base]
 ```
 
 4. To start the application:
